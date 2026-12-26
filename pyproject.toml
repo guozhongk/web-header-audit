@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "web-header-audit"
+version = "0.1.0"
+description = "Audit HTTP security response headers and cookie flags"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "guozhongk" }]
+keywords = ["security-headers", "http", "web-security", "audit"]
+
+[project.scripts]
+web-header-audit = "web_header_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
